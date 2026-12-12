@@ -3,145 +3,504 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Cosmic AI Assistant - Download for Windows</title>
+    <title>Cosmic AI Assistant — Futuristic Windows Desktop AI</title>
     <meta
       name="description"
       content="Download Cosmic AI Assistant for Windows. Futuristic chat, voice, screen vision, app control, missions, file tools, code tools, hand gestures, and smart desktop automation."
     />
     <link rel="icon" href="assets/cosmic.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="ambient-bg" aria-hidden="true">
+      <div class="nebula nebula-cyan"></div>
+      <div class="nebula nebula-violet"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
     <header class="topbar">
-      <a class="brand" href="#top" aria-label="Cosmic AI Assistant home">
-        <img src="assets/cosmic_icon.png" alt="" />
-        <span>Cosmic</span>
-      </a>
-      <nav class="nav" aria-label="Main navigation">
+      <div class="topbar-inner">
+        <a class="brand" href="#top" aria-label="Cosmic AI Assistant home">
+          <span class="brand-icon-wrap">
+            <img src="assets/cosmic_icon.png" alt="" />
+          </span>
+          <span class="brand-text">
+            <strong>Cosmic</strong>
+            <small>AI Assistant</small>
+          </span>
+        </a>
+
+        <nav class="nav" id="primary-nav" aria-label="Main navigation">
+          <a href="#features">Features</a>
+          <a href="#install">Install</a>
+          <a href="#requirements">Requirements</a>
+          <a href="#support">Commands</a>
+        </nav>
+
+        <div class="topbar-actions">
+          <span class="version-pill" title="Latest Windows Beta Release">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            v1.0.0 RC1
+          </span>
+          <a
+            class="nav-download"
+            href="https://github.com/Aniket-Mandawariya/Cosmic-Installer/releases/download/v1.0.0/Cosmic_Setup.exe"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Download</span>
+          </a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
         <a href="#features">Features</a>
-        <a href="#install">Install</a>
+        <a href="#install">Install Guide</a>
         <a href="#requirements">Requirements</a>
-        <a href="#support">Support</a>
-      </nav>
-      <a class="nav-download" href="https://github.com/Aniket-Mandawariya/Cosmic-Installer/releases/download/v1.0.0/Cosmic_Setup.exe">Download</a>
+        <a href="#support">Commands</a>
+        <a
+          class="mobile-download"
+          href="https://github.com/Aniket-Mandawariya/Cosmic-Installer/releases/download/v1.0.0/Cosmic_Setup.exe"
+        >
+          Download Cosmic_Setup.exe (129 MB)
+        </a>
+      </div>
     </header>
 
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-media" aria-hidden="true">
-          <img src="assets/cosmic_icon.png" alt="" />
-        </div>
         <div class="hero-content">
-          <p class="eyebrow">Windows desktop AI assistant - Beta V1.0.0 RC1</p>
-          <h1 id="hero-title">Cosmic AI Assistant</h1>
-          <p class="hero-copy">
-            A futuristic personal assistant for chat, voice commands, screen vision,
-            app launching, autonomous missions, file tools, code tools, plugins,
-            hand gestures, and safe Jarvis-style app control.
-          </p>
-          <div class="hero-actions">
-<a class="primary-button" href="https://github.com/Aniket-Mandawariya/Cosmic-Installer/releases/download/v1.0.0/Cosmic_Setup.exe">
-              Download Cosmic_Setup.exe
-            </a>
-            <a class="secondary-button" href="#install">View install steps</a>
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Windows Desktop AI • Beta V1.0.0 RC1</span>
           </div>
-          <div class="hero-stats" aria-label="Cosmic release information">
-            <span>Windows 10/11 (64-bit)</span>
-            <span>Installer: 129 MB</span>
-            <span>Build: 2026.12.11</span>
-            <span><a href="https://github.com/Aniket-Mandawariya/Cosmic-Installer/releases/download/v1.0.0/Cosmic_Setup.exe.sha256">Verify SHA-256</a></span>
+
+          <h1 id="hero-title">
+            Your desktop, <span class="gradient-text">upgraded with Cosmic AI.</span>
+          </h1>
+
+          <p class="hero-copy">
+            One futuristic Windows assistant for natural English &amp; Hinglish chat, voice commands,
+            screen vision, autonomous missions, file &amp; code tools, hand gestures, and safe
+            Jarvis-style app control.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="primary-button"
+              href="https://github.com/Aniket-Mandawariya/Cosmic-Installer/releases/download/v1.0.0/Cosmic_Setup.exe"
+            >
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Download Cosmic_Setup.exe</span>
+              <span class="btn-meta">129 MB</span>
+            </a>
+            <a class="secondary-button" href="#install">
+              <span>Install Guide</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-meta-bar" aria-label="Cosmic release information">
+            <div class="meta-item">
+              <span class="meta-label">Platform</span>
+              <strong>Windows 10/11 (64-bit)</strong>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Build</span>
+              <strong>2026.12.11</strong>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Installer</span>
+              <strong>129 MB Bundle</strong>
+            </div>
+            <a
+              class="meta-item meta-link"
+              href="https://github.com/Aniket-Mandawariya/Cosmic-Installer/releases/download/v1.0.0/Cosmic_Setup.exe.sha256"
+            >
+              <span class="meta-label">Integrity</span>
+              <strong>
+                Verify SHA-256
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </strong>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <div class="hud-window">
+            <div class="hud-glow" aria-hidden="true"></div>
+            <div class="hud-topbar">
+              <div class="hud-brand">
+                <img src="assets/cosmic_icon.png" alt="Cosmic AI Assistant icon" />
+                <div>
+                  <strong>COSMIC HUD V3</strong>
+                  <span>AI Core V2 • Local PC Ready</span>
+                </div>
+              </div>
+              <div class="hud-status">
+                <span class="status-pill">SAFE MODE ON</span>
+              </div>
+            </div>
+
+            <div class="hud-tabs" role="tablist" aria-label="Preview Cosmic modes">
+              <button class="hud-tab is-active" type="button" role="tab" aria-selected="true" data-hud-mode="chat">
+                Chat &amp; Email
+              </button>
+              <button class="hud-tab" type="button" role="tab" aria-selected="false" data-hud-mode="vision">
+                Screen Vision
+              </button>
+              <button class="hud-tab" type="button" role="tab" aria-selected="false" data-hud-mode="control">
+                App Control
+              </button>
+              <button class="hud-tab" type="button" role="tab" aria-selected="false" data-hud-mode="mission">
+                Missions
+              </button>
+            </div>
+
+            <div class="hud-body" aria-live="polite">
+              <div class="hud-orb-row">
+                <div class="orb-preview">
+                  <div class="orb-ring orb-ring-outer" aria-hidden="true"></div>
+                  <div class="orb-ring orb-ring-inner" aria-hidden="true"></div>
+                  <img src="assets/cosmic_icon.png" alt="" />
+                </div>
+                <div class="telemetry-grid">
+                  <div class="telemetry-chip">
+                    <span>Voice V2</span>
+                    <strong id="hud-voice-state">Wake Ready</strong>
+                  </div>
+                  <div class="telemetry-chip">
+                    <span>App Control</span>
+                    <strong id="hud-control-state">Validated</strong>
+                  </div>
+                  <div class="telemetry-chip">
+                    <span>Privacy</span>
+                    <strong>Local First</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hud-terminal">
+                <div class="terminal-msg user-msg">
+                  <span class="msg-tag">YOU</span>
+                  <p id="hud-prompt">Beta release ke liye team ko ek short update email draft kar do.</p>
+                </div>
+                <div class="terminal-msg ai-msg">
+                  <span class="msg-tag">COSMIC</span>
+                  <p id="hud-reply">
+                    Drafted subject &amp; body for <strong>Cosmic Beta V1.0.0 RC1</strong>. Ready to review
+                    in Smart Email Composer or trigger via voice.
+                  </p>
+                </div>
+              </div>
+
+              <div class="hud-footer-bar">
+                <span class="waveform" aria-hidden="true">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </span>
+                <span id="hud-action-label">AI Core V2 • English &amp; Hinglish Intent Routing</span>
+                <button class="hud-copy-btn copy-chip" type="button" id="hud-try-cmd" data-copy="help">
+                  Copy "help"
+                </button>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="features" class="section">
-        <div class="section-heading">
-          <p class="eyebrow">What Cosmic does</p>
-          <h2>One assistant for AI chat and desktop control.</h2>
+      <section class="highlights-strip" aria-label="Core architecture highlights">
+        <div class="highlight-pill">
+          <span class="highlight-value">17+</span>
+          <span class="highlight-desc">Built-in AI &amp; OS Modules</span>
         </div>
-        <div class="feature-grid">
-          <article class="feature-card">
-            <span class="feature-mark">UI</span>
+        <div class="highlight-pill">
+          <span class="highlight-value">EN / Hinglish</span>
+          <span class="highlight-desc">Natural Talking AI Routing</span>
+        </div>
+        <div class="highlight-pill">
+          <span class="highlight-value">Offline Ready</span>
+          <span class="highlight-desc">Local File, App &amp; Mission Tools</span>
+        </div>
+        <div class="highlight-pill">
+          <span class="highlight-value">Audited</span>
+          <span class="highlight-desc">Real App Control Off by Default</span>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-header-row">
+          <div class="section-heading">
+            <p class="eyebrow">Capabilities</p>
+            <h2>Everything you need in one desktop command center.</h2>
+            <p class="section-sub">
+              Explore all 17 core systems included inside Cosmic_Setup.exe — filter by category or browse the full stack.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter features by category">
+            <button class="filter-pill is-active" type="button" data-filter="all">All (17)</button>
+            <button class="filter-pill" type="button" data-filter="ai">AI &amp; Voice</button>
+            <button class="filter-pill" type="button" data-filter="desktop">Desktop &amp; Apps</button>
+            <button class="filter-pill" type="button" data-filter="automation">Vision &amp; Automation</button>
+            <button class="filter-pill" type="button" data-filter="security">HUD &amp; Security</button>
+          </div>
+        </div>
+
+        <div class="feature-grid" id="feature-grid">
+          <article class="feature-card is-featured" data-category="ai">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="14" rx="3" />
+                  <path d="M8 20h8M12 18v2M7 9h6M7 13h10" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="cat-badge">AI &amp; Voice</span>
+            </div>
             <h3>Modern Desktop UI</h3>
             <p>Redesigned dark assistant shell with selectable &amp; copyable chat replies and a searchable Commands &amp; Help guide.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">WA</span>
+
+          <article class="feature-card" data-category="automation">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L4 20l1.2-4.2A8.5 8.5 0 1 1 21 11.5Z" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="cat-badge">Automation</span>
+            </div>
             <h3>WhatsApp &amp; Notifications</h3>
             <p>Read Windows toast notifications and run background WhatsApp auto-replies with automatic voice alerts.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">EM</span>
+
+          <article class="feature-card" data-category="ai">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                  <path d="m4 7 8 6 8-6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="cat-badge">AI &amp; Voice</span>
+            </div>
             <h3>Smart Email &amp; Talking AI</h3>
             <p>Speak or write naturally in English or Hinglish to draft topic-based emails, message contacts, or trigger tools.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">AI</span>
+
+          <article class="feature-card" data-category="ai">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M12 3a6 6 0 0 1 6 6c0 2.1-1.1 3.9-2.6 5v2H8.6v-2A6 6 0 0 1 12 3Z" />
+                  <path d="M9.5 19h5M10.5 21.5h3" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="cat-badge">AI &amp; Voice</span>
+            </div>
             <h3>Conversational Chat</h3>
             <p>Use AI Core V2 for better intent understanding, follow-up context, and safer response planning.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">VC</span>
+
+          <article class="feature-card" data-category="ai">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <rect x="9" y="3" width="6" height="11" rx="3" />
+                  <path d="M5 11a7 7 0 0 0 14 0M12 18v3M8.5 21h7" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="cat-badge">AI &amp; Voice</span>
+            </div>
             <h3>Voice Assistant</h3>
             <p>Use Voice V2 with wake/listen support, TTS echo prevention, and better speaking protection.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">SV</span>
+
+          <article class="feature-card" data-category="automation">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M2 12s3.8-6 10-6 10 6 10 6-3.8 6-10 6-10-6-10-6Z" />
+                  <circle cx="12" cy="12" r="2.8" />
+                </svg>
+              </span>
+              <span class="cat-badge">Vision</span>
+            </div>
             <h3>Screen Vision</h3>
             <p>Ask Cosmic to explain your screen, read visible text, or analyze errors.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">AC</span>
+
+          <article class="feature-card is-featured" data-category="desktop">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M5 4l13 7-5.5 1.8L10.7 19 5 4Z" stroke-linejoin="round" />
+                  <path d="M14 14l5 5" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="cat-badge">Desktop &amp; Apps</span>
+            </div>
             <h3>App Control Agent</h3>
-            <p>Jarvis Hands can safely plan and validate clicks, typing, shortcuts, and app actions.</p>
+            <p>Jarvis Hands can safely plan and validate clicks, typing, shortcuts, and app actions — with Real App Control off by default.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">AP</span>
+
+          <article class="feature-card" data-category="desktop">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <rect x="3" y="3" width="8" height="8" rx="2" />
+                  <rect x="13" y="3" width="8" height="8" rx="2" />
+                  <rect x="3" y="13" width="8" height="8" rx="2" />
+                  <rect x="13" y="13" width="8" height="8" rx="2" />
+                </svg>
+              </span>
+              <span class="cat-badge">Desktop &amp; Apps</span>
+            </div>
             <h3>Universal App Access</h3>
             <p>Open, focus, scan, and manage Windows apps, Store apps, shortcuts, and settings.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">MS</span>
+
+          <article class="feature-card" data-category="automation">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="cat-badge">Automation</span>
+            </div>
             <h3>Mission Mode</h3>
             <p>Start coding, study, gaming, work, and presentation missions with local actions and mission tracking.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">FT</span>
+
+          <article class="feature-card" data-category="desktop">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M3 6.5A2.5 2.5 0 0 1 5.5 4H10l2 2.5h6.5A2.5 2.5 0 0 1 21 9v8.5a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-11Z" />
+                </svg>
+              </span>
+              <span class="cat-badge">Desktop &amp; Apps</span>
+            </div>
             <h3>File Tools</h3>
             <p>Search, create, open, organize, and safely delete files using Recycle Bin behavior.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">CD</span>
+
+          <article class="feature-card" data-category="desktop">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="cat-badge">Desktop &amp; Apps</span>
+            </div>
             <h3>Code Tools</h3>
             <p>Scan projects, run dev commands with confirmation, analyze errors, and apply approved edits with backups.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">HG</span>
+
+          <article class="feature-card" data-category="automation">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M12 11V4.5a1.5 1.5 0 0 1 3 0V11M9 11V6a1.5 1.5 0 0 1 3 0v5M15 11V6.5a1.5 1.5 0 0 1 3 0V14a6 6 0 0 1-12 0v-3.5a1.5 1.5 0 0 1 3 0" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="cat-badge">Vision</span>
+            </div>
             <h3>Hand Gestures</h3>
             <p>Use webcam gestures for mouse control, clicks, volume, brightness, and launch actions.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">PA</span>
+
+          <article class="feature-card" data-category="automation">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M12 3v3M12 18v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M3 12h3M18 12h3M4.9 19.1 7 17M17 7l2.1-2.1" stroke-linecap="round" />
+                  <circle cx="12" cy="12" r="3.5" />
+                </svg>
+              </span>
+              <span class="cat-badge">Automation</span>
+            </div>
             <h3>Proactive Assistant</h3>
             <p>Get smart greetings, battery alerts, break reminders, daily briefings, and routine suggestions.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">HUD</span>
+
+          <article class="feature-card is-featured" data-category="security">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <circle cx="12" cy="12" r="8.5" />
+                  <circle cx="12" cy="12" r="3.5" />
+                  <path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="cat-badge">HUD &amp; Core</span>
+            </div>
             <h3>HUD V3 Interface</h3>
             <p>Jarvis-style orb, agent activity, task timeline, system monitor, and voice visualization.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">PL</span>
+
+          <article class="feature-card" data-category="security">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M12 2 4 6.5v11L12 22l8-4.5v-11L12 2Z" stroke-linejoin="round" />
+                  <path d="M4 6.5 12 11l8-4.5M12 11v11" />
+                </svg>
+              </span>
+              <span class="cat-badge">HUD &amp; Core</span>
+            </div>
             <h3>Plugin Store V2</h3>
             <p>Install local beta plugins with permissions, sandboxing, updates, and starter templates.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">SC</span>
+
+          <article class="feature-card is-featured" data-category="security">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M12 3 4.5 6.5V12c0 4.8 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.7 7.5-9.5V6.5L12 3Z" stroke-linejoin="round" />
+                  <path d="m9 12 2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="cat-badge">Security</span>
+            </div>
             <h3>Security Center</h3>
             <p>Run security audit, privacy center, permission audit, diagnostics, and beta release checks.</p>
           </article>
-          <article class="feature-card">
-            <span class="feature-mark">ST</span>
+
+          <article class="feature-card" data-category="security">
+            <div class="card-top">
+              <span class="feature-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M3 12h4l2.5-6 4 12 2.5-6h5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="cat-badge">Security</span>
+            </div>
             <h3>Stability Layer</h3>
             <p>Diagnostics, health dashboard, backup system, problem reports, and safe recovery commands.</p>
           </article>
@@ -149,43 +508,71 @@
       </section>
 
       <section id="install" class="section split-section">
-        <div class="section-heading">
+        <div class="install-intro">
           <p class="eyebrow">Install Cosmic</p>
           <h2>Download once. Run Cosmic like a normal Windows app.</h2>
           <p>
             The installer bundles the desktop app, required internal files, plugin repository,
-updater files, and security modules. Users only download
-             <strong>Cosmic_Setup.exe</strong>. Online AI and Screen Vision use Cosmic Server when configured;
-            local commands and tools still work offline on the PC.
+            updater files, and security modules. Users only download
+            <strong>Cosmic_Setup.exe</strong>. Online AI and Screen Vision use Cosmic Server when
+            configured; local commands and tools still work offline on the PC.
           </p>
+
+          <div class="verify-box">
+            <div class="verify-box-head">
+              <span>Optional PowerShell Checksum Verify</span>
+              <a
+                href="https://github.com/Aniket-Mandawariya/Cosmic-Installer/releases/download/v1.0.0/Cosmic_Setup.exe.sha256"
+              >
+                Open .sha256 file
+              </a>
+            </div>
+            <div class="verify-cmd-row">
+              <code>Get-FileHash .\Cosmic_Setup.exe -Algorithm SHA256</code>
+              <button
+                class="copy-chip small-copy"
+                type="button"
+                data-copy="Get-FileHash .\Cosmic_Setup.exe -Algorithm SHA256"
+              >
+                Copy
+              </button>
+            </div>
+          </div>
         </div>
-        <div class="steps">
+
+        <div class="steps-timeline">
           <div class="step">
-            <span>1</span>
-            <div>
+            <span class="step-num">01</span>
+            <div class="step-body">
               <h3>Download</h3>
               <p>Click the download button and save <strong>Cosmic_Setup.exe</strong>.</p>
             </div>
           </div>
           <div class="step">
-            <span>2</span>
-            <div>
+            <span class="step-num">02</span>
+            <div class="step-body">
               <h3>Install</h3>
               <p>Run the installer, allow Windows permissions if prompted, and finish setup.</p>
             </div>
           </div>
           <div class="step">
-            <span>3</span>
-            <div>
+            <span class="step-num">03</span>
+            <div class="step-body">
               <h3>Start</h3>
               <p>Open Cosmic from the Desktop shortcut or Windows Start menu.</p>
             </div>
           </div>
           <div class="step">
-            <span>4</span>
-            <div>
+            <span class="step-num">04</span>
+            <div class="step-body">
               <h3>Test</h3>
-              <p>Type <button class="copy-chip" data-copy="final release check">final release check</button> in chat to check the release package.</p>
+              <p>
+                Type
+                <button class="copy-chip inline-chip" type="button" data-copy="final release check">
+                  final release check
+                </button>
+                in chat to verify the release package.
+              </p>
             </div>
           </div>
         </div>
@@ -194,61 +581,113 @@ updater files, and security modules. Users only download
       <section id="requirements" class="section requirements">
         <div class="section-heading">
           <p class="eyebrow">Before install</p>
-          <h2>What the other PC needs.</h2>
+          <h2>What your Windows PC needs.</h2>
         </div>
         <div class="requirement-list">
-          <div>
+          <article class="req-card">
+            <span class="req-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                <path d="M3 5.5 11 4v7.5H3V5.5Zm9.5-1.7L21 2.5v9h-8.5V3.8ZM3 13h8v7.5L3 19v-6Zm9.5 0H21v9l-8.5-1.3V13Z" />
+              </svg>
+            </span>
             <h3>Windows</h3>
             <p>Windows 10 or Windows 11, 64-bit recommended.</p>
-          </div>
-          <div>
+          </article>
+          <article class="req-card">
+            <span class="req-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3.5 12h17M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18" />
+              </svg>
+            </span>
             <h3>Internet</h3>
             <p>Required for online AI replies, server-based Screen Vision, and speech recognition services.</p>
-          </div>
-          <div>
+          </article>
+          <article class="req-card">
+            <span class="req-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                <rect x="9" y="3" width="6" height="11" rx="3" />
+                <path d="M5 11a7 7 0 0 0 14 0M12 18v3M8.5 21h7" stroke-linecap="round" />
+              </svg>
+            </span>
             <h3>Microphone</h3>
             <p>Needed for voice input, wake/sleep listening, and spoken command control.</p>
-          </div>
-          <div>
+          </article>
+          <article class="req-card">
+            <span class="req-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                <rect x="3" y="6" width="13" height="12" rx="2.5" />
+                <path d="m16 10 5-3v10l-5-3v-4Z" stroke-linejoin="round" />
+              </svg>
+            </span>
             <h3>Webcam</h3>
             <p>Needed for hand gesture control and emotion detection.</p>
-          </div>
+          </article>
         </div>
       </section>
 
-      <section id="support" class="section support-panel">
-        <div>
-          <p class="eyebrow">Quick support</p>
-          <h2>Useful first commands.</h2>
-          <p>After opening Cosmic, try these inside the chat page.</p>
-        </div>
-        <div class="command-list" aria-label="Useful Cosmic commands">
-          <button class="copy-chip" data-copy="help">help</button>
-          <button class="copy-chip" data-copy="whatsapp auto reply on">whatsapp auto reply on</button>
-          <button class="copy-chip" data-copy="check notifications">check notifications</button>
-          <button class="copy-chip" data-copy="troubleshoot">troubleshoot</button>
-          <button class="copy-chip" data-copy="system health">system health</button>
-          <button class="copy-chip" data-copy="security audit">security audit</button>
-          <button class="copy-chip" data-copy="final release check">final release check</button>
-          <button class="copy-chip" data-copy="show plugin store">show plugin store</button>
-          <button class="copy-chip" data-copy="explain my screen">explain my screen</button>
-          <button class="copy-chip" data-copy="open chrome">open chrome</button>
-          <button class="copy-chip" data-copy="app control status">app control status</button>
-          <button class="copy-chip" data-copy="open notepad">open notepad</button>
-          <button class="copy-chip" data-copy="click text area">click text area</button>
-          <button class="copy-chip" data-copy="type hello cosmic">type hello cosmic</button>
-          <button class="copy-chip" data-copy="scan project">scan project</button>
-          <button class="copy-chip" data-copy="prepare coding workspace">prepare coding workspace</button>
-          <button class="copy-chip" data-copy="start coding mission">start coding mission</button>
-          <button class="copy-chip" data-copy="start gesture">start gesture</button>
-          <button class="copy-chip" data-copy="stop action">stop action</button>
+      <section id="support" class="section support-section">
+        <div class="support-panel">
+          <div class="support-header">
+            <div>
+              <p class="eyebrow">Command Palette</p>
+              <h2>Useful first commands.</h2>
+              <p>Click any command to copy it, then paste it inside Cosmic chat.</p>
+            </div>
+            <div class="command-search-wrap">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+              </svg>
+              <input
+                id="command-search"
+                type="search"
+                placeholder="Search 19 commands..."
+                aria-label="Filter Cosmic commands"
+              />
+            </div>
+          </div>
+
+          <div class="command-list" id="command-list" aria-label="Useful Cosmic commands">
+            <button class="copy-chip" type="button" data-copy="help">help</button>
+            <button class="copy-chip" type="button" data-copy="whatsapp auto reply on">whatsapp auto reply on</button>
+            <button class="copy-chip" type="button" data-copy="check notifications">check notifications</button>
+            <button class="copy-chip" type="button" data-copy="troubleshoot">troubleshoot</button>
+            <button class="copy-chip" type="button" data-copy="system health">system health</button>
+            <button class="copy-chip" type="button" data-copy="security audit">security audit</button>
+            <button class="copy-chip" type="button" data-copy="final release check">final release check</button>
+            <button class="copy-chip" type="button" data-copy="show plugin store">show plugin store</button>
+            <button class="copy-chip" type="button" data-copy="explain my screen">explain my screen</button>
+            <button class="copy-chip" type="button" data-copy="open chrome">open chrome</button>
+            <button class="copy-chip" type="button" data-copy="app control status">app control status</button>
+            <button class="copy-chip" type="button" data-copy="open notepad">open notepad</button>
+            <button class="copy-chip" type="button" data-copy="click text area">click text area</button>
+            <button class="copy-chip" type="button" data-copy="type hello cosmic">type hello cosmic</button>
+            <button class="copy-chip" type="button" data-copy="scan project">scan project</button>
+            <button class="copy-chip" type="button" data-copy="prepare coding workspace">prepare coding workspace</button>
+            <button class="copy-chip" type="button" data-copy="start coding mission">start coding mission</button>
+            <button class="copy-chip" type="button" data-copy="start gesture">start gesture</button>
+            <button class="copy-chip" type="button" data-copy="stop action">stop action</button>
+          </div>
+          <p class="command-empty" id="command-empty" hidden>No matching commands found.</p>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <span>Cosmic AI Assistant</span>
-      <span>Built for Windows desktop AI and local PC control.</span>
+      <div class="footer-brand">
+        <img src="assets/cosmic_icon.png" alt="" />
+        <div>
+          <strong>Cosmic AI Assistant</strong>
+          <span>Built for Windows desktop AI and local PC control.</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#install">Install</a>
+        <a href="https://github.com/Aniket-Mandawariya/Cosmic-Installer/releases/download/v1.0.0/Cosmic_Setup.exe">Download Setup</a>
+        <a href="https://github.com/Aniket-Mandawariya/Cosmic-Installer/releases/download/v1.0.0/Cosmic_Setup.exe.sha256">SHA-256</a>
+      </div>
     </footer>
 
     <div class="toast" role="status" aria-live="polite"></div>
