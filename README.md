@@ -10,8 +10,12 @@ https://github.com/Aniket-Mandawariya/Cosmic-Installer/releases/download/v1.0.0/
 
 ## Current Website Copy
 
-Updated for the 2026-06-24 Cosmic Beta V1.0.0 RC1 build:
+Updated for the 2026-12-11 Cosmic Beta V1.0.0 RC1 build:
 
+- Modernized desktop UI with selectable/copyable chat bubbles and searchable Commands & Help guide
+- Talking-type natural AI action routing for English & Hinglish requests
+- Background WhatsApp Auto-Responder and Windows Notification Reader
+- Topic-based smart Email Composer with automatic body & subject drafting
 - AI Core V2 and safer response planning
 - Autonomous Mode V3
 - App Control Agent / Jarvis Hands assist mode
